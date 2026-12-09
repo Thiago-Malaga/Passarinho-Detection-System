@@ -1,0 +1,2190 @@
+{
+  "fs": 44100,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "f_low": 1000.0,
+  "f_high": 8500.0,
+  "filter_order": 4,
+  "usar_whitening": true,
+  "k_atividade": 0.4,
+  "viz_tempo": 2,
+  "viz_freq": 4,
+  "fator_limiar": 1.9,
+  "piso_energia": 0.05,
+  "max_picos_frame": 5,
+  "fan_out": 3,
+  "dt_min": 1,
+  "dt_max": 20,
+  "df_max": 200,
+  "q_freq": 8,
+  "q_df": 2,
+  "q_tempo": 1,
+  "min_rec_hash": 2,
+  "vizinhanca_hash": 1,
+  "peso_vizinho": 0.5,
+  "alpha_alinhamento": 0.6,
+  "q_offset": 8,
+  "min_evidencia_rejeicao": 0.0,
+  "min_margem_rejeicao": 0.0,
+  "versao_hash": 2,
+  "bin_min": 46,
+  "bin_max": 395,
+  "sos": [
+    [
+      0.027822191331583267,
+      0.055644382663166535,
+      0.027822191331583267,
+      1.0,
+      -0.5796381039585828,
+      0.1420738155735367
+    ],
+    [
+      1.0,
+      2.0,
+      1.0,
+      1.0,
+      -0.5727748892085643,
+      0.545544550943474
+    ],
+    [
+      1.0,
+      -2.0,
+      1.0,
+      1.0,
+      -1.7139517742200412,
+      0.7397519870925681
+    ],
+    [
+      1.0,
+      -2.0,
+      1.0,
+      1.0,
+      -1.8919891245233305,
+      0.9122051010225039
+    ]
+  ],
+  "especies": {
+    "0": "00_bem_te_vi",
+    "1": "01_sabia_laranjeira",
+    "2": "02_tico_tico",
+    "3": "03_joao_de_barro",
+    "4": "04_corruira",
+    "5": "05_sanhaco_cinzento",
+    "6": "06_cardinal",
+    "7": "07_canario_da_terra",
+    "8": "08_quero_quero",
+    "9": "09_gralha_azul",
+    "10": "10_suiriri",
+    "11": "11_coruja_buraqueira",
+    "12": "12_chupim",
+    "13": "13_alma_de_gato",
+    "14": "14_curicaca",
+    "15": "15_beija_flor_tesoura",
+    "16": "16_lavadeira_mascarada",
+    "17": "17_pardal",
+    "18": "18_trinca_ferro",
+    "19": "19_andorinha_pequena_de_casa"
+  },
+  "gravacoes": [
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_1035650.wav",
+      "num_picos": 896,
+      "num_hashes": 2610
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_1192231.wav",
+      "num_picos": 638,
+      "num_hashes": 1839
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_816989.wav",
+      "num_picos": 605,
+      "num_hashes": 1684
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_817034.wav",
+      "num_picos": 659,
+      "num_hashes": 1926
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_838528.wav",
+      "num_picos": 846,
+      "num_hashes": 2500
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_857530.wav",
+      "num_picos": 734,
+      "num_hashes": 2112
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_898263.wav",
+      "num_picos": 119,
+      "num_hashes": 329
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_921841.wav",
+      "num_picos": 715,
+      "num_hashes": 2025
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_927016.wav",
+      "num_picos": 588,
+      "num_hashes": 1617
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_927023.wav",
+      "num_picos": 370,
+      "num_hashes": 1096
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_939068.wav",
+      "num_picos": 360,
+      "num_hashes": 1042
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_974391.wav",
+      "num_picos": 424,
+      "num_hashes": 1223
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_974566.wav",
+      "num_picos": 973,
+      "num_hashes": 2777
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_974577.wav",
+      "num_picos": 823,
+      "num_hashes": 2351
+    },
+    {
+      "especie_id": 0,
+      "especie_nome": "00_bem_te_vi",
+      "arquivo": "xc_983844.wav",
+      "num_picos": 435,
+      "num_hashes": 1289
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1006659.wav",
+      "num_picos": 841,
+      "num_hashes": 2493
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1050561.wav",
+      "num_picos": 687,
+      "num_hashes": 1975
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1050568.wav",
+      "num_picos": 431,
+      "num_hashes": 1246
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1051859.wav",
+      "num_picos": 972,
+      "num_hashes": 2760
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1053481.wav",
+      "num_picos": 263,
+      "num_hashes": 708
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1058579.wav",
+      "num_picos": 993,
+      "num_hashes": 2918
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_1198563.wav",
+      "num_picos": 1146,
+      "num_hashes": 3391
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_913487.wav",
+      "num_picos": 1008,
+      "num_hashes": 2850
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_923201.wav",
+      "num_picos": 340,
+      "num_hashes": 923
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_940068.wav",
+      "num_picos": 1157,
+      "num_hashes": 3270
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_940072.wav",
+      "num_picos": 931,
+      "num_hashes": 2650
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_974027.wav",
+      "num_picos": 834,
+      "num_hashes": 2410
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_974088.wav",
+      "num_picos": 183,
+      "num_hashes": 524
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_974643.wav",
+      "num_picos": 372,
+      "num_hashes": 1092
+    },
+    {
+      "especie_id": 1,
+      "especie_nome": "01_sabia_laranjeira",
+      "arquivo": "xc_979639.wav",
+      "num_picos": 621,
+      "num_hashes": 1846
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_1018943.wav",
+      "num_picos": 208,
+      "num_hashes": 589
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_1049362.wav",
+      "num_picos": 237,
+      "num_hashes": 691
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_1150901.wav",
+      "num_picos": 708,
+      "num_hashes": 1829
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_738492.wav",
+      "num_picos": 722,
+      "num_hashes": 2038
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_770503.wav",
+      "num_picos": 247,
+      "num_hashes": 668
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_782161.wav",
+      "num_picos": 826,
+      "num_hashes": 2371
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_788948.wav",
+      "num_picos": 391,
+      "num_hashes": 1154
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_805869.wav",
+      "num_picos": 247,
+      "num_hashes": 720
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_810437.wav",
+      "num_picos": 617,
+      "num_hashes": 1551
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_830196.wav",
+      "num_picos": 420,
+      "num_hashes": 1221
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_837428.wav",
+      "num_picos": 472,
+      "num_hashes": 1343
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_837431.wav",
+      "num_picos": 738,
+      "num_hashes": 2084
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_883532.wav",
+      "num_picos": 371,
+      "num_hashes": 1079
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_883533.wav",
+      "num_picos": 215,
+      "num_hashes": 605
+    },
+    {
+      "especie_id": 2,
+      "especie_nome": "02_tico_tico",
+      "arquivo": "xc_898237.wav",
+      "num_picos": 862,
+      "num_hashes": 2312
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_1163747.wav",
+      "num_picos": 483,
+      "num_hashes": 1417
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_654347.wav",
+      "num_picos": 652,
+      "num_hashes": 1924
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_737044.wav",
+      "num_picos": 449,
+      "num_hashes": 1296
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_789014.wav",
+      "num_picos": 203,
+      "num_hashes": 586
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_800253.wav",
+      "num_picos": 885,
+      "num_hashes": 2554
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_811938.wav",
+      "num_picos": 804,
+      "num_hashes": 2331
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_823461.wav",
+      "num_picos": 499,
+      "num_hashes": 1472
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_823928.wav",
+      "num_picos": 227,
+      "num_hashes": 667
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_823942.wav",
+      "num_picos": 1068,
+      "num_hashes": 3110
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_834079.wav",
+      "num_picos": 521,
+      "num_hashes": 1537
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_834080.wav",
+      "num_picos": 1011,
+      "num_hashes": 2991
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_863820.wav",
+      "num_picos": 1272,
+      "num_hashes": 3646
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_872643.wav",
+      "num_picos": 1189,
+      "num_hashes": 3504
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_872654.wav",
+      "num_picos": 1300,
+      "num_hashes": 3877
+    },
+    {
+      "especie_id": 3,
+      "especie_nome": "03_joao_de_barro",
+      "arquivo": "xc_921848.wav",
+      "num_picos": 481,
+      "num_hashes": 1417
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1008364.wav",
+      "num_picos": 335,
+      "num_hashes": 934
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1009444.wav",
+      "num_picos": 606,
+      "num_hashes": 1418
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1009596.wav",
+      "num_picos": 338,
+      "num_hashes": 975
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1017297.wav",
+      "num_picos": 550,
+      "num_hashes": 1630
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1162116.wav",
+      "num_picos": 1120,
+      "num_hashes": 3100
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1163701.wav",
+      "num_picos": 232,
+      "num_hashes": 672
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1172796.wav",
+      "num_picos": 580,
+      "num_hashes": 1684
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1172813.wav",
+      "num_picos": 551,
+      "num_hashes": 1589
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1172960.wav",
+      "num_picos": 570,
+      "num_hashes": 1663
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1177265.wav",
+      "num_picos": 359,
+      "num_hashes": 1005
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1182991.wav",
+      "num_picos": 1002,
+      "num_hashes": 2844
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_1183074.wav",
+      "num_picos": 1044,
+      "num_hashes": 3039
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_974406.wav",
+      "num_picos": 190,
+      "num_hashes": 560
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_974580.wav",
+      "num_picos": 443,
+      "num_hashes": 1298
+    },
+    {
+      "especie_id": 4,
+      "especie_nome": "04_corruira",
+      "arquivo": "xc_985376.wav",
+      "num_picos": 220,
+      "num_hashes": 625
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_1136818.wav",
+      "num_picos": 1055,
+      "num_hashes": 2937
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_737479.wav",
+      "num_picos": 213,
+      "num_hashes": 628
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_743980.wav",
+      "num_picos": 819,
+      "num_hashes": 2406
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_743981.wav",
+      "num_picos": 763,
+      "num_hashes": 2229
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_753600.wav",
+      "num_picos": 714,
+      "num_hashes": 2068
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_789055.wav",
+      "num_picos": 1095,
+      "num_hashes": 3046
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_800203.wav",
+      "num_picos": 843,
+      "num_hashes": 2347
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_811892.wav",
+      "num_picos": 328,
+      "num_hashes": 874
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_811939.wav",
+      "num_picos": 777,
+      "num_hashes": 2238
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_857495.wav",
+      "num_picos": 1163,
+      "num_hashes": 3289
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_930888.wav",
+      "num_picos": 536,
+      "num_hashes": 1587
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_930897.wav",
+      "num_picos": 668,
+      "num_hashes": 1986
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_941381.wav",
+      "num_picos": 543,
+      "num_hashes": 1572
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_974090.wav",
+      "num_picos": 1169,
+      "num_hashes": 3312
+    },
+    {
+      "especie_id": 5,
+      "especie_nome": "05_sanhaco_cinzento",
+      "arquivo": "xc_974159.wav",
+      "num_picos": 599,
+      "num_hashes": 1767
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_1151292.wav",
+      "num_picos": 273,
+      "num_hashes": 762
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_115735.wav",
+      "num_picos": 450,
+      "num_hashes": 1226
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_115736.wav",
+      "num_picos": 377,
+      "num_hashes": 1030
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_115737.wav",
+      "num_picos": 566,
+      "num_hashes": 1563
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_144401.wav",
+      "num_picos": 463,
+      "num_hashes": 1236
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_211671.wav",
+      "num_picos": 858,
+      "num_hashes": 2410
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_211672.wav",
+      "num_picos": 216,
+      "num_hashes": 604
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_215507.wav",
+      "num_picos": 134,
+      "num_hashes": 359
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_308410.wav",
+      "num_picos": 919,
+      "num_hashes": 2608
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_42103.wav",
+      "num_picos": 525,
+      "num_hashes": 1450
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_686312.wav",
+      "num_picos": 411,
+      "num_hashes": 1061
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_686315.wav",
+      "num_picos": 325,
+      "num_hashes": 765
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_686320.wav",
+      "num_picos": 293,
+      "num_hashes": 753
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_770676.wav",
+      "num_picos": 387,
+      "num_hashes": 1051
+    },
+    {
+      "especie_id": 6,
+      "especie_nome": "06_cardinal",
+      "arquivo": "xc_823945.wav",
+      "num_picos": 126,
+      "num_hashes": 313
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_1006617.wav",
+      "num_picos": 1008,
+      "num_hashes": 2794
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_1017275.wav",
+      "num_picos": 1155,
+      "num_hashes": 3263
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_1018580.wav",
+      "num_picos": 454,
+      "num_hashes": 1232
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_1052997.wav",
+      "num_picos": 1153,
+      "num_hashes": 3324
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_1135369.wav",
+      "num_picos": 617,
+      "num_hashes": 1676
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_800382.wav",
+      "num_picos": 995,
+      "num_hashes": 2849
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_811935.wav",
+      "num_picos": 1541,
+      "num_hashes": 4429
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_863720.wav",
+      "num_picos": 595,
+      "num_hashes": 1674
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_863815.wav",
+      "num_picos": 394,
+      "num_hashes": 1095
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_884358.wav",
+      "num_picos": 1271,
+      "num_hashes": 3563
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_921854.wav",
+      "num_picos": 1094,
+      "num_hashes": 3132
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_927017.wav",
+      "num_picos": 985,
+      "num_hashes": 2786
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_939089.wav",
+      "num_picos": 608,
+      "num_hashes": 1678
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_957943.wav",
+      "num_picos": 788,
+      "num_hashes": 2203
+    },
+    {
+      "especie_id": 7,
+      "especie_nome": "07_canario_da_terra",
+      "arquivo": "xc_964058.wav",
+      "num_picos": 621,
+      "num_hashes": 1707
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1034704.wav",
+      "num_picos": 836,
+      "num_hashes": 2354
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1035214.wav",
+      "num_picos": 1097,
+      "num_hashes": 3061
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1052033.wav",
+      "num_picos": 608,
+      "num_hashes": 1672
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1074965.wav",
+      "num_picos": 1342,
+      "num_hashes": 3991
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1136807.wav",
+      "num_picos": 946,
+      "num_hashes": 2755
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1137787.wav",
+      "num_picos": 563,
+      "num_hashes": 1629
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1162094.wav",
+      "num_picos": 427,
+      "num_hashes": 1159
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1163742.wav",
+      "num_picos": 1242,
+      "num_hashes": 3635
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_1163749.wav",
+      "num_picos": 488,
+      "num_hashes": 1369
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_837994.wav",
+      "num_picos": 666,
+      "num_hashes": 1962
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_863923.wav",
+      "num_picos": 989,
+      "num_hashes": 2769
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_883513.wav",
+      "num_picos": 336,
+      "num_hashes": 847
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_928580.wav",
+      "num_picos": 273,
+      "num_hashes": 779
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_974094.wav",
+      "num_picos": 899,
+      "num_hashes": 2464
+    },
+    {
+      "especie_id": 8,
+      "especie_nome": "08_quero_quero",
+      "arquivo": "xc_974563.wav",
+      "num_picos": 845,
+      "num_hashes": 2424
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_294707.wav",
+      "num_picos": 1221,
+      "num_hashes": 3433
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_298132.wav",
+      "num_picos": 800,
+      "num_hashes": 2325
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_347731.wav",
+      "num_picos": 336,
+      "num_hashes": 944
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_410730.wav",
+      "num_picos": 1008,
+      "num_hashes": 2820
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_414826.wav",
+      "num_picos": 337,
+      "num_hashes": 958
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_414827.wav",
+      "num_picos": 821,
+      "num_hashes": 2308
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_414828.wav",
+      "num_picos": 577,
+      "num_hashes": 1603
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_469281.wav",
+      "num_picos": 281,
+      "num_hashes": 784
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_476540.wav",
+      "num_picos": 1014,
+      "num_hashes": 2871
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_556253.wav",
+      "num_picos": 924,
+      "num_hashes": 2620
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_614785.wav",
+      "num_picos": 859,
+      "num_hashes": 2449
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_650649.wav",
+      "num_picos": 1550,
+      "num_hashes": 4470
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_724677.wav",
+      "num_picos": 1311,
+      "num_hashes": 3813
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_725247.wav",
+      "num_picos": 350,
+      "num_hashes": 958
+    },
+    {
+      "especie_id": 9,
+      "especie_nome": "09_gralha_azul",
+      "arquivo": "xc_995034.wav",
+      "num_picos": 1656,
+      "num_hashes": 4722
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1017688.wav",
+      "num_picos": 315,
+      "num_hashes": 917
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1023374.wav",
+      "num_picos": 50,
+      "num_hashes": 141
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1035215.wav",
+      "num_picos": 840,
+      "num_hashes": 2341
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1035572.wav",
+      "num_picos": 653,
+      "num_hashes": 1814
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1080173.wav",
+      "num_picos": 368,
+      "num_hashes": 980
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1135469.wav",
+      "num_picos": 295,
+      "num_hashes": 859
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1164971.wav",
+      "num_picos": 682,
+      "num_hashes": 1933
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1182983.wav",
+      "num_picos": 457,
+      "num_hashes": 1268
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1182995.wav",
+      "num_picos": 174,
+      "num_hashes": 450
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1191638.wav",
+      "num_picos": 105,
+      "num_hashes": 294
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1191707.wav",
+      "num_picos": 534,
+      "num_hashes": 1556
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_1195841.wav",
+      "num_picos": 414,
+      "num_hashes": 1175
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_974144.wav",
+      "num_picos": 682,
+      "num_hashes": 1978
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_974370.wav",
+      "num_picos": 60,
+      "num_hashes": 167
+    },
+    {
+      "especie_id": 10,
+      "especie_nome": "10_suiriri",
+      "arquivo": "xc_974371.wav",
+      "num_picos": 611,
+      "num_hashes": 1763
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_1016000.wav",
+      "num_picos": 928,
+      "num_hashes": 2665
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_1016001.wav",
+      "num_picos": 508,
+      "num_hashes": 1500
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_1054736.wav",
+      "num_picos": 71,
+      "num_hashes": 200
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_1054737.wav",
+      "num_picos": 119,
+      "num_hashes": 335
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_1162239.wav",
+      "num_picos": 676,
+      "num_hashes": 1919
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_1162306.wav",
+      "num_picos": 228,
+      "num_hashes": 656
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_217481.wav",
+      "num_picos": 459,
+      "num_hashes": 1354
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_323491.wav",
+      "num_picos": 673,
+      "num_hashes": 1983
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_369889.wav",
+      "num_picos": 322,
+      "num_hashes": 900
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_369890.wav",
+      "num_picos": 317,
+      "num_hashes": 856
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_56884.wav",
+      "num_picos": 622,
+      "num_hashes": 1844
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_6469.wav",
+      "num_picos": 357,
+      "num_hashes": 1063
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_85415.wav",
+      "num_picos": 367,
+      "num_hashes": 1071
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_856416.wav",
+      "num_picos": 512,
+      "num_hashes": 1369
+    },
+    {
+      "especie_id": 11,
+      "especie_nome": "11_coruja_buraqueira",
+      "arquivo": "xc_944329.wav",
+      "num_picos": 416,
+      "num_hashes": 1134
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_1008474.wav",
+      "num_picos": 829,
+      "num_hashes": 2328
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_1163735.wav",
+      "num_picos": 127,
+      "num_hashes": 350
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_616382.wav",
+      "num_picos": 610,
+      "num_hashes": 1685
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_665932.wav",
+      "num_picos": 269,
+      "num_hashes": 733
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_677778.wav",
+      "num_picos": 75,
+      "num_hashes": 210
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_706948.wav",
+      "num_picos": 210,
+      "num_hashes": 527
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_737003.wav",
+      "num_picos": 415,
+      "num_hashes": 1198
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_759601.wav",
+      "num_picos": 635,
+      "num_hashes": 1673
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_802654.wav",
+      "num_picos": 859,
+      "num_hashes": 2532
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_838046.wav",
+      "num_picos": 156,
+      "num_hashes": 415
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_843354.wav",
+      "num_picos": 307,
+      "num_hashes": 894
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_893237.wav",
+      "num_picos": 756,
+      "num_hashes": 2137
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_921850.wav",
+      "num_picos": 309,
+      "num_hashes": 906
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_960452.wav",
+      "num_picos": 714,
+      "num_hashes": 2035
+    },
+    {
+      "especie_id": 12,
+      "especie_nome": "12_chupim",
+      "arquivo": "xc_974299.wav",
+      "num_picos": 116,
+      "num_hashes": 339
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_1035978.wav",
+      "num_picos": 499,
+      "num_hashes": 1434
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_1064336.wav",
+      "num_picos": 245,
+      "num_hashes": 545
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_1137790.wav",
+      "num_picos": 149,
+      "num_hashes": 418
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_1192014.wav",
+      "num_picos": 88,
+      "num_hashes": 250
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_753744.wav",
+      "num_picos": 533,
+      "num_hashes": 1371
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_789601.wav",
+      "num_picos": 227,
+      "num_hashes": 640
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_811922.wav",
+      "num_picos": 152,
+      "num_hashes": 448
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_837927.wav",
+      "num_picos": 338,
+      "num_hashes": 1001
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_838062.wav",
+      "num_picos": 130,
+      "num_hashes": 315
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_838543.wav",
+      "num_picos": 540,
+      "num_hashes": 1504
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_901370.wav",
+      "num_picos": 183,
+      "num_hashes": 471
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_901539.wav",
+      "num_picos": 1812,
+      "num_hashes": 5321
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_927104.wav",
+      "num_picos": 891,
+      "num_hashes": 2646
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_940505.wav",
+      "num_picos": 538,
+      "num_hashes": 1401
+    },
+    {
+      "especie_id": 13,
+      "especie_nome": "13_alma_de_gato",
+      "arquivo": "xc_961358.wav",
+      "num_picos": 687,
+      "num_hashes": 1831
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_1050455.wav",
+      "num_picos": 379,
+      "num_hashes": 1093
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_1059980.wav",
+      "num_picos": 824,
+      "num_hashes": 2339
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_1062328.wav",
+      "num_picos": 351,
+      "num_hashes": 906
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_1163693.wav",
+      "num_picos": 309,
+      "num_hashes": 776
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_1163737.wav",
+      "num_picos": 520,
+      "num_hashes": 1510
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_769097.wav",
+      "num_picos": 1338,
+      "num_hashes": 3895
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_769663.wav",
+      "num_picos": 177,
+      "num_hashes": 501
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_800197.wav",
+      "num_picos": 452,
+      "num_hashes": 1256
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_811936.wav",
+      "num_picos": 726,
+      "num_hashes": 2042
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_832914.wav",
+      "num_picos": 718,
+      "num_hashes": 2025
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_840157.wav",
+      "num_picos": 882,
+      "num_hashes": 2534
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_854871.wav",
+      "num_picos": 603,
+      "num_hashes": 1644
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_879278.wav",
+      "num_picos": 129,
+      "num_hashes": 268
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_985374.wav",
+      "num_picos": 489,
+      "num_hashes": 1387
+    },
+    {
+      "especie_id": 14,
+      "especie_nome": "14_curicaca",
+      "arquivo": "xc_989795.wav",
+      "num_picos": 176,
+      "num_hashes": 473
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_1136839.wav",
+      "num_picos": 639,
+      "num_hashes": 1702
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_737494.wav",
+      "num_picos": 677,
+      "num_hashes": 1747
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_753620.wav",
+      "num_picos": 662,
+      "num_hashes": 1867
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_753625.wav",
+      "num_picos": 428,
+      "num_hashes": 1192
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_753647.wav",
+      "num_picos": 941,
+      "num_hashes": 2676
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_789034.wav",
+      "num_picos": 101,
+      "num_hashes": 169
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_800149.wav",
+      "num_picos": 1249,
+      "num_hashes": 3546
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_813195.wav",
+      "num_picos": 325,
+      "num_hashes": 926
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_824507.wav",
+      "num_picos": 531,
+      "num_hashes": 1369
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_826745.wav",
+      "num_picos": 1740,
+      "num_hashes": 5041
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_920665.wav",
+      "num_picos": 120,
+      "num_hashes": 250
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_921842.wav",
+      "num_picos": 564,
+      "num_hashes": 1631
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_927014.wav",
+      "num_picos": 271,
+      "num_hashes": 682
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_933838.wav",
+      "num_picos": 805,
+      "num_hashes": 2291
+    },
+    {
+      "especie_id": 15,
+      "especie_nome": "15_beija_flor_tesoura",
+      "arquivo": "xc_953336.wav",
+      "num_picos": 651,
+      "num_hashes": 1730
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_1070607.wav",
+      "num_picos": 1192,
+      "num_hashes": 3407
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_1151444.wav",
+      "num_picos": 715,
+      "num_hashes": 2001
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_427377.wav",
+      "num_picos": 242,
+      "num_hashes": 663
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_563367.wav",
+      "num_picos": 686,
+      "num_hashes": 1856
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_563369.wav",
+      "num_picos": 703,
+      "num_hashes": 2024
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_580171.wav",
+      "num_picos": 1060,
+      "num_hashes": 3066
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_658502.wav",
+      "num_picos": 314,
+      "num_hashes": 933
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_696955.wav",
+      "num_picos": 89,
+      "num_hashes": 237
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_745046.wav",
+      "num_picos": 390,
+      "num_hashes": 1017
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_769552.wav",
+      "num_picos": 1040,
+      "num_hashes": 2989
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_769564.wav",
+      "num_picos": 683,
+      "num_hashes": 1960
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_831110.wav",
+      "num_picos": 470,
+      "num_hashes": 1203
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_913478.wav",
+      "num_picos": 1122,
+      "num_hashes": 3156
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_974386.wav",
+      "num_picos": 1702,
+      "num_hashes": 4958
+    },
+    {
+      "especie_id": 16,
+      "especie_nome": "16_lavadeira_mascarada",
+      "arquivo": "xc_974562.wav",
+      "num_picos": 63,
+      "num_hashes": 150
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_1043457.wav",
+      "num_picos": 627,
+      "num_hashes": 1723
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_1155413.wav",
+      "num_picos": 1464,
+      "num_hashes": 4219
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_421493.wav",
+      "num_picos": 782,
+      "num_hashes": 2220
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_428537.wav",
+      "num_picos": 487,
+      "num_hashes": 1331
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_443452.wav",
+      "num_picos": 621,
+      "num_hashes": 1644
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_517593.wav",
+      "num_picos": 876,
+      "num_hashes": 2304
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_522713.wav",
+      "num_picos": 765,
+      "num_hashes": 2125
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_549156.wav",
+      "num_picos": 265,
+      "num_hashes": 693
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_587187.wav",
+      "num_picos": 944,
+      "num_hashes": 2673
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_588097.wav",
+      "num_picos": 833,
+      "num_hashes": 2339
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_588807.wav",
+      "num_picos": 858,
+      "num_hashes": 2454
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_588808.wav",
+      "num_picos": 273,
+      "num_hashes": 699
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_690724.wav",
+      "num_picos": 579,
+      "num_hashes": 1510
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_696956.wav",
+      "num_picos": 745,
+      "num_hashes": 2024
+    },
+    {
+      "especie_id": 17,
+      "especie_nome": "17_pardal",
+      "arquivo": "xc_872648.wav",
+      "num_picos": 645,
+      "num_hashes": 1879
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_1050498.wav",
+      "num_picos": 291,
+      "num_hashes": 783
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_1051960.wav",
+      "num_picos": 188,
+      "num_hashes": 461
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_1053008.wav",
+      "num_picos": 378,
+      "num_hashes": 1059
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_1188647.wav",
+      "num_picos": 339,
+      "num_hashes": 922
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_1193001.wav",
+      "num_picos": 167,
+      "num_hashes": 480
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_1193157.wav",
+      "num_picos": 290,
+      "num_hashes": 794
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_785680.wav",
+      "num_picos": 365,
+      "num_hashes": 1058
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_845250.wav",
+      "num_picos": 163,
+      "num_hashes": 424
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_898288.wav",
+      "num_picos": 1304,
+      "num_hashes": 3813
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_898290.wav",
+      "num_picos": 1237,
+      "num_hashes": 3557
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_932735.wav",
+      "num_picos": 736,
+      "num_hashes": 2062
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_932737.wav",
+      "num_picos": 541,
+      "num_hashes": 1531
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_933905.wav",
+      "num_picos": 221,
+      "num_hashes": 628
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_949958.wav",
+      "num_picos": 927,
+      "num_hashes": 2680
+    },
+    {
+      "especie_id": 18,
+      "especie_nome": "18_trinca_ferro",
+      "arquivo": "xc_973689.wav",
+      "num_picos": 224,
+      "num_hashes": 618
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_1003101.wav",
+      "num_picos": 1104,
+      "num_hashes": 3190
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_1016007.wav",
+      "num_picos": 947,
+      "num_hashes": 2759
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_1106991.wav",
+      "num_picos": 1214,
+      "num_hashes": 3507
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_1150897.wav",
+      "num_picos": 983,
+      "num_hashes": 2745
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_132310.wav",
+      "num_picos": 1257,
+      "num_hashes": 3629
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_211416.wav",
+      "num_picos": 886,
+      "num_hashes": 2507
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_236128.wav",
+      "num_picos": 358,
+      "num_hashes": 931
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_285513.wav",
+      "num_picos": 982,
+      "num_hashes": 2825
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_332668.wav",
+      "num_picos": 430,
+      "num_hashes": 1154
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_339584.wav",
+      "num_picos": 781,
+      "num_hashes": 2238
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_427864.wav",
+      "num_picos": 676,
+      "num_hashes": 1945
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_427865.wav",
+      "num_picos": 1439,
+      "num_hashes": 4224
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_468125.wav",
+      "num_picos": 971,
+      "num_hashes": 2804
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_500219.wav",
+      "num_picos": 314,
+      "num_hashes": 852
+    },
+    {
+      "especie_id": 19,
+      "especie_nome": "19_andorinha_pequena_de_casa",
+      "arquivo": "xc_782931.wav",
+      "num_picos": 662,
+      "num_hashes": 1860
+    }
+  ]
+}
