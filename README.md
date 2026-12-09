@@ -1,6 +1,5 @@
 # Passarinho-Detection-System
 ## Identificador de Cantos de Aves
-### Pipeline de Processamento Digital de Sinais e Indexação — Python
 
 # Criado por Gabriel Felipe Ferdinandi de Souza e Thiago André Mattos Málaga
 
