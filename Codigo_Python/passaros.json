@@ -1,0 +1,105 @@
+{
+    "aves": [
+        {
+            "pasta": "00_bem_te_vi",
+            "nome_cientifico": "Pitangus sulphuratus",
+            "quantidade": 15
+        },
+        {
+            "pasta": "01_sabia_laranjeira",
+            "nome_cientifico": "Turdus rufiventris",
+            "quantidade": 15
+        },
+        {
+            "pasta": "02_tico_tico",
+            "nome_cientifico": "Zonotrichia capensis",
+            "quantidade": 15
+        },
+        {
+            "pasta": "03_joao_de_barro",
+            "nome_cientifico": "Furnarius rufus",
+            "quantidade": 15
+        },
+        {
+            "pasta": "04_corruira",
+            "nome_cientifico": "Troglodytes aedon",
+            "quantidade": 15
+        },
+        {
+            "pasta": "05_sanhaco_cinzento",
+            "nome_cientifico": "Thraupis sayaca",
+            "quantidade": 15
+        },
+        {
+            "pasta": "06_cardinal",
+            "nome_cientifico": "Paroaria coronata",
+            "quantidade": 15
+        },
+        {
+            "pasta": "07_canario_da_terra",
+            "nome_cientifico": "Sicalis flaveola",
+            "quantidade": 15
+        },
+        {
+            "pasta": "08_quero_quero",
+            "nome_cientifico": "Vanellus chilensis",
+            "quantidade": 15
+        },
+        {
+            "pasta": "09_gralha_azul",
+            "nome_cientifico": "Cyanocorax caeruleus",
+            "quantidade": 15
+        },
+        {
+            "pasta": "10_suiriri",
+            "nome_cientifico": "Tyrannus melancholicus",
+            "quantidade": 15
+        },
+        {
+            "pasta": "11_coruja_buraqueira",
+            "nome_cientifico": "Athene cunicularia",
+            "quantidade": 15
+        },
+        {
+            "pasta": "12_chupim",
+            "nome_cientifico": "Molothrus bonariensis",
+            "quantidade": 15
+        },
+        {
+            "pasta": "13_alma_de_gato",
+            "nome_cientifico": "Piaya cayana",
+            "quantidade": 15
+        },
+        {
+            "pasta": "14_curicaca",
+            "nome_cientifico": "Theristicus caudatus",
+            "quantidade": 15
+        },
+        {
+            "pasta": "15_beija_flor_tesoura",
+            "nome_cientifico": "Eupetomena macroura",
+            "quantidade": 15
+        },
+        {
+            "pasta": "16_lavadeira_mascarada",
+            "nome_cientifico": "Fluvicola nengeta",
+            "quantidade": 15
+        },
+        {
+            "pasta": "17_pardal",
+            "nome_cientifico": "Passer domesticus",
+            "quantidade": 15
+        },
+        {
+            "pasta": "18_trinca_ferro",
+            "nome_cientifico": "Saltator similis",
+            "quantidade": 15
+        },
+        {
+            "pasta": "19_andorinha_pequena_de_casa",
+            "nome_cientifico": "Pygochelidon cyanoleuca",
+            "quantidade": 15
+        }
+        
+    ]
+}
